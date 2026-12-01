@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:43:03.475Z",
+  "generatedAt": "2026-12-01T21:07:21.490Z",
   "repo": "Keelcodes/keel",
   "metrics": [
     {
@@ -59,10 +59,10 @@
     {
       "id": "npm.downloads",
       "label": "npm weekly downloads",
-      "value": 182,
+      "value": 194,
       "source": "npm registry API",
       "frequency": "weekly",
-      "display": "182",
+      "display": "194",
       "target": "TBD"
     },
     {
@@ -186,11 +186,11 @@
   "packages": [
     {
       "name": "@keelcodes/adapters",
-      "weeklyDownloads": 20
+      "weeklyDownloads": 19
     },
     {
       "name": "@keelcodes/cli",
-      "weeklyDownloads": 7
+      "weeklyDownloads": 8
     },
     {
       "name": "@keelcodes/conformance",
@@ -198,19 +198,19 @@
     },
     {
       "name": "@keelcodes/manifest",
-      "weeklyDownloads": 7
+      "weeklyDownloads": 8
     },
     {
       "name": "@keelcodes/mcp",
-      "weeklyDownloads": 91
+      "weeklyDownloads": 97
     },
     {
       "name": "@keelcodes/migrate",
-      "weeklyDownloads": 7
+      "weeklyDownloads": 9
     },
     {
       "name": "@keelcodes/policy",
-      "weeklyDownloads": 12
+      "weeklyDownloads": 14
     },
     {
       "name": "@keelcodes/self-host",
@@ -218,7 +218,7 @@
     },
     {
       "name": "@keelcodes/settlement",
-      "weeklyDownloads": 6
+      "weeklyDownloads": 7
     }
   ],
   "chains": [
@@ -257,7 +257,7 @@
       "id": 1,
       "key": "eth",
       "name": "ETH",
-      "cursorBlock": 26528453,
+      "cursorBlock": 26537835,
       "accounts": [
         "0x17a024a6b253a7008c895721b8391f30207ab102",
         "0x24ca01a120bb6a81bb859d7f26583e7d835792bb",
@@ -292,7 +292,7 @@
     {
       "file": "npm-downloads.svg",
       "label": "npm / week",
-      "value": "182",
+      "value": "194",
       "color": "#007ec6"
     }
   ]
