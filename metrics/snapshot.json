@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:46:46.950Z",
+  "generatedAt": "2026-12-31T10:57:41.001Z",
   "repo": "Keelcodes/keel",
   "metrics": [
     {
@@ -59,10 +59,10 @@
     {
       "id": "npm.downloads",
       "label": "npm weekly downloads",
-      "value": 333,
+      "value": 352,
       "source": "npm registry API",
       "frequency": "weekly",
-      "display": "333",
+      "display": "352",
       "target": "TBD"
     },
     {
@@ -186,39 +186,39 @@
   "packages": [
     {
       "name": "@keelcodes/adapters",
-      "weeklyDownloads": 24
+      "weeklyDownloads": 35
     },
     {
       "name": "@keelcodes/cli",
-      "weeklyDownloads": 12
+      "weeklyDownloads": 13
     },
     {
       "name": "@keelcodes/conformance",
-      "weeklyDownloads": 15
-    },
-    {
-      "name": "@keelcodes/manifest",
-      "weeklyDownloads": 12
-    },
-    {
-      "name": "@keelcodes/mcp",
-      "weeklyDownloads": 201
-    },
-    {
-      "name": "@keelcodes/migrate",
-      "weeklyDownloads": 11
-    },
-    {
-      "name": "@keelcodes/policy",
       "weeklyDownloads": 14
     },
     {
+      "name": "@keelcodes/manifest",
+      "weeklyDownloads": 11
+    },
+    {
+      "name": "@keelcodes/mcp",
+      "weeklyDownloads": 206
+    },
+    {
+      "name": "@keelcodes/migrate",
+      "weeklyDownloads": 10
+    },
+    {
+      "name": "@keelcodes/policy",
+      "weeklyDownloads": 12
+    },
+    {
       "name": "@keelcodes/self-host",
-      "weeklyDownloads": 25
+      "weeklyDownloads": 34
     },
     {
       "name": "@keelcodes/settlement",
-      "weeklyDownloads": 19
+      "weeklyDownloads": 17
     }
   ],
   "chains": [
@@ -257,7 +257,7 @@
       "id": 1,
       "key": "eth",
       "name": "ETH",
-      "cursorBlock": 26742599,
+      "cursorBlock": 26749800,
       "accounts": [
         "0x17a024a6b253a7008c895721b8391f30207ab102",
         "0x24ca01a120bb6a81bb859d7f26583e7d835792bb",
@@ -292,7 +292,7 @@
     {
       "file": "npm-downloads.svg",
       "label": "npm / week",
-      "value": "333",
+      "value": "352",
       "color": "#007ec6"
     }
   ]
